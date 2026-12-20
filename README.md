@@ -1,25 +1,24 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1BA900&width=435&lines=writeUp+Reader;CTF-player;Full+Stack)](https://git.io/typing-svg)
-</div>
-Languages
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,ts,js,nodejs,bash&theme=dark"/>
-</p>
-tools
-<p>
-<img src="https://skillicons.dev/icons?i=linux,git,docker,vscode&theme=dark"/>
-</p>
-CyberScurity researcher and  Writeup Reader 
-<p>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark,burpsuite&theme=dark"/>
-</p>
-Connect
+### Languages
+[![Languages](https://skillicons.dev/icons?i=c,cpp,ts,js,py,dart,kotlin,bash)](https://skillicons.dev)
 
-<p>
-<a href="https://github.com/bleu-fire">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-<a href="https://www.linkedin.com/in/bleu-fire">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
+### Backend, Web & Mobile
+[![Backend, Web and Mobile](https://skillicons.dev/icons?i=nodejs,express,nestjs,react,nextjs,flutter,tailwind,vite)](https://skillicons.dev)
 
-</p>
+### Databases & ORM
+[![Databases and ORM](https://skillicons.dev/icons?i=postgres,redis,prisma,sequelize)](https://skillicons.dev)
+
+### Tools & Design
+[![Tools and Design](https://skillicons.dev/icons?i=linux,debian,git,githubactions,docker,vercel,netlify,neovim,vscode,figma,blender,obsidian,notion)](https://skillicons.dev)
+
+### Systems, AI & Mobile Extras
+- **Systems & Networking:** POSIX / BSD sockets, libevdev, manual memory management
+- **Mobile & Motion:** React Native (Expo & CLI), WatermelonDB, GSAP, ScrollTrigger, Lenis, Remotion
+- **AI & Automation:** RAG (Pinecone), PostGIS, BullMQ, MCP & SKILL.md agent workflows, Playwright, Gemini Vision
+- **Dev Environment & Design:** Zed, Helix, Podman, tmux, Jira, Plane, Krita, Inkscape, Photopea, Kdenlive
+
+### Cybersecurity & Reverse Engineering
+Writeup reader & CTF player (Hack The Box, TryHackMe, crackmes.one)
+- **Tools:** Ghidra, GDB, LLDB, Wireshark, Nmap, Burp Suite, ilspycmd
+
+### Connect
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/bleu-fire)
