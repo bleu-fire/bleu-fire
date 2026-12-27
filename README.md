@@ -1,5 +1,5 @@
 ### Languages
-[![Languages](https://skillicons.dev/icons?i=c,cpp,ts,js,py,dart,kotlin,bash)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=c,cpp,rust,ts,js,py,dart,kotlin,bash)](https://skillicons.dev)
 
 ### Backend, Web and Mobile
 [![Backend, Web and Mobile](https://skillicons.dev/icons?i=nodejs,express,nestjs,react,nextjs,flutter,tailwind,vite)](https://skillicons.dev)
@@ -19,6 +19,9 @@
 ### Cybersecurity and Reverse Engineering
 Writeup reader and CTF player (Hack The Box)
 - **Tools:** Ghidra, GDB, LLDB, Wireshark, Nmap
+
+### Certifications and Badges
+- [Getting Started with Rust (LFEL1002) — Linux Foundation](https://www.credly.com/org/the-linux-foundation/badge/lfel1002-getting-started-with-rust)
 
 ### Connect
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/bleu-fire)
