@@ -2,15 +2,16 @@
 [![Languages](https://skillicons.dev/icons?i=c,cpp,rust,ts,js,py,dart,kotlin,bash&perline=9)](https://skillicons.dev)
 
 ### Backend, Web and Mobile
-[![Backend, Web and Mobile](https://skillicons.dev/icons?i=nodejs,express,nestjs,react,nextjs,flutter,tailwind,vite&perline=8)](https://skillicons.dev)
+[![Backend, Web and Mobile](https://skillicons.dev/icons?i=nodejs,express,nestjs,react,nextjs,flutter,tailwind,vite,jest&perline=9)](https://skillicons.dev)
 
 ### Databases and ORM
 [![Databases and ORM](https://skillicons.dev/icons?i=postgres,redis,prisma,sequelize&perline=4)](https://skillicons.dev)
 
 ### Tools and Design
-[![Tools and Design](https://skillicons.dev/icons?i=linux,debian,git,githubactions,docker,vercel,netlify,neovim,vscode,figma,blender,obsidian,notion&perline=7)](https://skillicons.dev)
+[![Tools and Design](https://skillicons.dev/icons?i=linux,debian,arch,gentoo,vim,neovim,git,githubactions,docker,vercel,netlify,vscode,figma,blender,obsidian,notion&perline=8)](https://skillicons.dev)
 
 <p>
+  <img src="https://cdn.simpleicons.org/hyprland/58E1FF" width="48" height="48" alt="Hyprland" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="48" height="48" alt="Jira" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" width="48" height="48" alt="Inkscape" />
   <img src="https://cdn.simpleicons.org/krita/3BABFF" width="48" height="48" alt="Krita" />
@@ -24,6 +25,7 @@
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React Native" />
+  <img src="https://cdn.simpleicons.org/expo/FFFFFF" width="48" height="48" alt="Expo" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostGIS" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" />
 </p>
@@ -42,4 +44,9 @@ Writeup reader and CTF player (Hack The Box)
 </p>
 
 ### Certifications and Badges
-<a href="https
+<a href="https://www.credly.com/org/the-linux-foundation/badge/lfel1002-getting-started-with-rust">
+  <img src="https://img.shields.io/badge/Linux%20Foundation-LFEL1002%20Rust-14171C?style=flat-square&color=14171C" alt="Linux Foundation LFEL1002" />
+</a>
+
+### Connect
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/bleu-fire)
