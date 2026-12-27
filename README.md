@@ -11,7 +11,7 @@
 [![Tools and Design](https://skillicons.dev/icons?i=linux,debian,git,githubactions,docker,vercel,netlify,neovim,vscode,figma,blender,obsidian,notion&perline=7)](https://skillicons.dev)
 
 ### Systems, AI and Mobile Extras
-[![Systems and AI](https://skillicons.dev/icons?i=linux,c,cpp,redis,docker,podman,kubernetes&perline=7)](https://skillicons.dev)
+[![Systems and AI](https://skillicons.dev/icons?i=linux,c,cpp,redis,docker,kubernetes&perline=6)](https://skillicons.dev)
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React Native" />
