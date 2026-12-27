@@ -13,8 +13,8 @@
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="48" height="48" alt="Jira" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" width="48" height="48" alt="Inkscape" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/krita/krita-original.svg" width="48" height="48" alt="Krita" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kdenlive/kdenlive-original.svg" width="48" height="48" alt="Kdenlive" />
+  <img src="https://cdn.simpleicons.org/krita/3BABFF" width="48" height="48" alt="Krita" />
+  <img src="https://cdn.simpleicons.org/kdenlive/527EB2" width="48" height="48" alt="Kdenlive" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tmux/tmux-original.svg" width="48" height="48" alt="tmux" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" width="48" height="48" alt="Podman" />
 </p>
@@ -42,9 +42,4 @@ Writeup reader and CTF player (Hack The Box)
 </p>
 
 ### Certifications and Badges
-<a href="https://www.credly.com/org/the-linux-foundation/badge/lfel1002-getting-started-with-rust">
-  <img src="https://img.shields.io/badge/Linux%20Foundation-LFEL1002%20Rust-14171C?style=flat-square&color=14171C" alt="Linux Foundation LFEL1002" />
-</a>
-
-### Connect
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/bleu-fire)
+<a href="https
