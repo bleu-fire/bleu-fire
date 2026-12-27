@@ -20,19 +20,18 @@
 Writeup reader and CTF player (Hack The Box)
 
 <p>
-  <a href="https://ghidra-sre.org/"><code>Ghidra</code></a>
-  <a href="https://www.sourceware.org/gdb/"><img src="https://cdn.simpleicons.org/gnu/white" width="28" height="28" alt="GDB" /> <code>GDB</code></a>
-  <a href="https://lldb.llvm.org/"><img src="https://cdn.simpleicons.org/llvm/white" width="28" height="28" alt="LLDB" /> <code>LLDB</code></a>
-  <a href="https://www.wireshark.org/"><img src="https://cdn.simpleicons.org/wireshark/white" width="28" height="28" alt="Wireshark" /> <code>Wireshark</code></a>
-  <a href="https://nmap.org/"><code>Nmap</code></a>
-  <code>Cutter</code>
-  <code>Valgrind</code>
+  <a href="https://ghidra-sre.org/"><img src="https://img.shields.io/badge/Ghidra-111111?style=for-the-badge&logo=gnubash&logoColor=white" alt="Ghidra" /></a>
+  <a href="https://www.sourceware.org/gdb/"><img src="https://img.shields.io/badge/GDB-111111?style=for-the-badge&logo=gnu&logoColor=white" alt="GDB" /></a>
+  <a href="https://lldb.llvm.org/"><img src="https://img.shields.io/badge/LLDB-111111?style=for-the-badge&logo=llvm&logoColor=white" alt="LLDB" /></a>
+  <a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" /></a>
+  <a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Nmap" /></a>
+  <a href="https://cutter.re/"><img src="https://img.shields.io/badge/Cutter-111111?style=for-the-badge" alt="Cutter" /></a>
+  <a href="https://valgrind.org/"><img src="https://img.shields.io/badge/Valgrind-111111?style=for-the-badge" alt="Valgrind" /></a>
 </p>
 
 ### Certifications and Badges
 <a href="https://www.credly.com/org/the-linux-foundation/badge/lfel1002-getting-started-with-rust">
-  <img src="https://cdn.simpleicons.org/linuxfoundation/white" width="28" height="28" alt="Linux Foundation" />
-  <code>LFEL1002</code> <strong>Linux Foundation · Getting Started with Rust</strong>
+  <img src="https://img.shields.io/badge/Linux%20Foundation-LFEL1002%20Rust-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="Linux Foundation LFEL1002" />
 </a>
 
 ### Connect
