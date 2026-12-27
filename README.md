@@ -26,8 +26,8 @@ Writeup reader and CTF player (Hack The Box)
 
 <p>
   <a href="https://ghidra-sre.org/"><img src="https://img.shields.io/badge/Ghidra-111111?style=flat-square&logo=gnubash&logoColor=white" alt="Ghidra" /></a>
-  <a href="https://www.sourceware.org/gdb/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gnu/gnu-original.svg" width="24" height="24" alt="GDB" /></a>
-  <a href="https://lldb.llvm.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/llvm/llvm-original.svg" width="24" height="24" alt="LLDB" /></a>
+  <a href="https://www.sourceware.org/gdb/"><img src="https://img.shields.io/badge/GDB-111111?style=flat-square&logo=gnu&logoColor=white" alt="GDB" /></a>
+  <a href="https://lldb.llvm.org/"><img src="https://img.shields.io/badge/LLDB-111111?style=flat-square&logo=llvm&logoColor=white" alt="LLDB" /></a>
   <a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" /></a>
   <a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-111111?style=flat-square&logo=linux&logoColor=white" alt="Nmap" /></a>
   <code>Cutter</code>
