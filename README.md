@@ -8,7 +8,7 @@
 [![Databases and ORM](https://skillicons.dev/icons?i=postgres,redis,prisma,sequelize&perline=4)](https://skillicons.dev)
 
 ### Tools and Design
-[![Tools and Design](https://skillicons.dev/icons?i=linux,debian,arch,gentoo,vim,neovim,git,githubactions,docker,vercel,netlify,vscode,figma,blender,obsidian,notion&perline=8)](https://skillicons.dev)
+[![Tools and Design](https://skillicons.dev/icons?i=linux,debian,ubuntu,arch,gentoo,nginx,vim,neovim,git,githubactions,docker,vercel,netlify,vscode,figma,blender,obsidian,notion&perline=9)](https://skillicons.dev)
 
 <p>
   <img src="https://cdn.simpleicons.org/hyprland/58E1FF" width="48" height="48" alt="Hyprland" />
@@ -21,7 +21,7 @@
 </p>
 
 ### Systems, AI and Mobile Extras
-[![Systems and AI](https://skillicons.dev/icons?i=linux,c,cpp,redis,docker,kubernetes&perline=6)](https://skillicons.dev)
+[![Systems and AI](https://skillicons.dev/icons?i=linux,c,cpp,redis,docker,nginx,kubernetes&perline=7)](https://skillicons.dev)
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React Native" />
@@ -34,18 +34,18 @@
 Writeup reader and CTF player (Hack The Box)
 
 <p>
-  <a href="https://ghidra-sre.org/"><img src="https://img.shields.io/badge/Ghidra-14171C?style=flat-square&color=14171C" alt="Ghidra" /></a>
-  <a href="https://www.sourceware.org/gdb/"><img src="https://img.shields.io/badge/GDB-14171C?style=flat-square&color=14171C" alt="GDB" /></a>
-  <a href="https://lldb.llvm.org/"><img src="https://img.shields.io/badge/LLDB-14171C?style=flat-square&color=14171C" alt="LLDB" /></a>
-  <a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-14171C?style=flat-square&color=14171C" alt="Wireshark" /></a>
-  <a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-14171C?style=flat-square&color=14171C" alt="Nmap" /></a>
-  <a href="https://cutter.re/"><img src="https://img.shields.io/badge/Cutter-14171C?style=flat-square&color=14171C" alt="Cutter" /></a>
-  <a href="https://valgrind.org/"><img src="https://img.shields.io/badge/Valgrind-14171C?style=flat-square&color=14171C" alt="Valgrind" /></a>
+  <a href="https://ghidra-sre.org/"><img src="https://img.shields.io/badge/Ghidra-14171C?style=flat-square&logo=gnubash&logoColor=white" alt="Ghidra" /></a>
+  <a href="https://www.sourceware.org/gdb/"><img src="https://img.shields.io/badge/GDB-14171C?style=flat-square&logo=gnu&logoColor=white" alt="GDB" /></a>
+  <a href="https://lldb.llvm.org/"><img src="https://img.shields.io/badge/LLDB-14171C?style=flat-square&logo=llvm&logoColor=white" alt="LLDB" /></a>
+  <a href="https://www.wireshark.org/"><img src="https://img.shields.io/badge/Wireshark-14171C?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" /></a>
+  <a href="https://nmap.org/"><img src="https://img.shields.io/badge/Nmap-14171C?style=flat-square&logo=linux&logoColor=white" alt="Nmap" /></a>
+  <a href="https://cutter.re/"><img src="https://img.shields.io/badge/Cutter-14171C?style=flat-square&logo=linux&logoColor=white" alt="Cutter" /></a>
+  <a href="https://valgrind.org/"><img src="https://img.shields.io/badge/Valgrind-14171C?style=flat-square&logo=linux&logoColor=white" alt="Valgrind" /></a>
 </p>
 
 ### Certifications and Badges
 <a href="https://www.credly.com/org/the-linux-foundation/badge/lfel1002-getting-started-with-rust">
-  <img src="https://img.shields.io/badge/Linux%20Foundation-LFEL1002%20Rust-14171C?style=flat-square&color=14171C" alt="Linux Foundation LFEL1002" />
+  <img src="https://img.shields.io/badge/Linux%20Foundation-LFEL1002%20Rust-14171C?style=flat-square&logo=linuxfoundation&logoColor=white" alt="Linux Foundation LFEL1002" />
 </a>
 
 ### Connect
