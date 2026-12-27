@@ -18,7 +18,8 @@
 
 ### Cybersecurity and Reverse Engineering
 Writeup reader and CTF player (Hack The Box)
-- **Tools:** Ghidra, GDB, LLDB, Wireshark, Nmap
+
+<code>Ghidra</code> <code>GDB</code> <code>LLDB</code> <code>Wireshark</code> <code>Nmap</code> <code>Cutter</code> <code>Valgrind</code>
 
 ### Certifications and Badges
 <a href="https://www.credly.com/org/the-linux-foundation/badge/lfel1002-getting-started-with-rust">
