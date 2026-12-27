@@ -10,15 +10,22 @@
 ### Tools and Design
 [![Tools and Design](https://skillicons.dev/icons?i=linux,debian,git,githubactions,docker,vercel,netlify,neovim,vscode,figma,blender,obsidian,notion&perline=7)](https://skillicons.dev)
 
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="48" height="48" alt="Jira" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" width="48" height="48" alt="Inkscape" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/krita/krita-original.svg" width="48" height="48" alt="Krita" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kdenlive/kdenlive-original.svg" width="48" height="48" alt="Kdenlive" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tmux/tmux-original.svg" width="48" height="48" alt="tmux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" width="48" height="48" alt="Podman" />
+</p>
+
 ### Systems, AI and Mobile Extras
 [![Systems and AI](https://skillicons.dev/icons?i=linux,c,cpp,redis,docker,kubernetes&perline=6)](https://skillicons.dev)
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React Native" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostGIS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="48" height="48" alt="Jira" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="48" height="48" alt="Playwright" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" width="48" height="48" alt="Inkscape" />
 </p>
 
 ### Cybersecurity and Reverse Engineering
