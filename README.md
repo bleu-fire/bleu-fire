@@ -21,7 +21,9 @@ Writeup reader and CTF player (Hack The Box)
 - **Tools:** Ghidra, GDB, LLDB, Wireshark, Nmap
 
 ### Certifications and Badges
-- [Getting Started with Rust (LFEL1002) — Linux Foundation](https://www.credly.com/org/the-linux-foundation/badge/lfel1002-getting-started-with-rust)
+<a href="https://www.credly.com/org/the-linux-foundation/badge/lfel1002-getting-started-with-rust">
+  <code>LFEL1002</code> <strong>Linux Foundation · Getting Started with Rust</strong>
+</a>
 
 ### Connect
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/bleu-fire)
