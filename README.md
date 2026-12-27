@@ -8,7 +8,7 @@
 [![Databases and ORM](https://skillicons.dev/icons?i=postgres,redis,prisma,sequelize&perline=4)](https://skillicons.dev)
 
 ### Tools and Design
-[![Tools and Design](https://skillicons.dev/icons?i=linux,debian,ubuntu,arch,gentoo,nginx,vim,neovim,git,githubactions,docker,vercel,netlify,vscode,figma,blender,obsidian,notion&perline=6)](https://skillicons.dev)
+[![Tools and Design](https://skillicons.dev/icons?i=linux,debian,ubuntu,arch,nginx,vim,neovim,git,githubactions,docker,vercel,netlify,vscode,figma,blender,obsidian,notion&perline=6)](https://skillicons.dev)
 
 <p>
   <img src="https://cdn.simpleicons.org/hyprland/58E1FF" width="48" height="48" alt="Hyprland" />
